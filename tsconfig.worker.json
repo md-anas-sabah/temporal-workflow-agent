@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "outDir": "./dist",
+    "rootDir": "./temporal",
+    "declaration": true,
+    "sourceMap": true
+  },
+  "include": ["temporal/**/*.ts"],
+  "exclude": ["node_modules", "app", ".next"]
+}
